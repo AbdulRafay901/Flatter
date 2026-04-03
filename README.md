@@ -24,7 +24,7 @@ Font Awesome
 🌐 Live Demo
 
 Check out the live website on Netlify:
-https://flatter-restaurant.netlify.app
+https://flatters.netlify.app/
 
 📸 Screenshots
 
@@ -33,14 +33,27 @@ https://flatter-restaurant.netlify.app
 ![Gallery Page](images/Gallery.png)
 
 
-flatter-restaurant/
-│── index.html
+## 📂 Project Structure
+
+```
+Flatter
+│
+├── Blog-images
 │── css/
 │   └── style.css
-│── script.js
-│ 
 │── images/
-│── Blog-images/
+│── preview.colorlib.com-1762865095348/
+│── about.html
+│── blog.html
+│── about.html
+│── contact.html
+│── gallery.html
+│── menu.html
+│── script.js
+│── service.html
+
+ 
+```
 
 
 ⚙️ How to Run Locally
